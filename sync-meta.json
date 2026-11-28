@@ -1,0 +1,19 @@
+{
+  "generator": "scripts/build_agy_plugin.py",
+  "profile": "modular",
+  "version": "1.0.0",
+  "sourceRepo": "https://github.com/Saikojin/seikoclaw-harness",
+  "sourceCommit": "37e4fd44801e",
+  "packs": {
+    "seikoagy-core": 79,
+    "seikoagy-gamedev": 107,
+    "seikoagy-blender": 95
+  },
+  "totalSkills": 281,
+  "skippedNonSkillDirs": [
+    "poteto-mode",
+    "references",
+    "reflect",
+    "typescript-best-practices"
+  ]
+}

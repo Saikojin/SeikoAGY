@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "seikoagy-blender",
+  "displayName": "SeikoAGY Blender",
+  "version": "1.0.0",
+  "description": "Blender MCP 3D modeling, art direction, lookdev, rigging, animation, optimization, and game-engine export workflows.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Plan a game-ready Blender hard-surface asset pipeline with LODs and UVs",
+    "Direct a stylized or horror lookdev pass with PBR materials and lighting",
+    "Audit and optimize a Blender scene for Godot, Unity, or Unreal export"
+  ],
+  "author": {
+    "name": "Saikojin",
+    "url": "https://github.com/Saikojin"
+  },
+  "homepage": "https://github.com/Saikojin/SeikoAGY",
+  "repository": "https://github.com/Saikojin/SeikoAGY",
+  "license": "MIT",
+  "keywords": [
+    "seikoclaw",
+    "blender",
+    "3d",
+    "modeling",
+    "art-direction",
+    "pbr",
+    "rigging"
+  ]
+}

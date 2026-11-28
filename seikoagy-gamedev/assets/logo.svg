@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="#0F172A" stroke="#7C3AED" stroke-width="6"/>
+  <path d="M36 42 L64 26 L92 42 L92 86 L64 102 L36 86 Z" fill="none" stroke="#7C3AED" stroke-width="4" stroke-linejoin="round" opacity="0.45"/>
+  <text x="64" y="75" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="38" font-weight="800" fill="#F8FAFC" letter-spacing="1">GD</text>
+</svg>

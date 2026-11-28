@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "seikoagy-core",
+  "displayName": "SeikoAGY Core",
+  "version": "1.0.0",
+  "description": "24 First-Principle engineering directives, PreToolUse safety guardrails, QA & spec-review gates, security audits, and core developer skills.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run a preflight security and code-quality audit on this repository",
+    "Design a formal specification and ticket plan before implementing this feature",
+    "Review my current diff for root causes, blast radius, and code slop"
+  ],
+  "author": {
+    "name": "Saikojin",
+    "url": "https://github.com/Saikojin"
+  },
+  "homepage": "https://github.com/Saikojin/SeikoAGY",
+  "repository": "https://github.com/Saikojin/SeikoAGY",
+  "license": "MIT",
+  "keywords": [
+    "seikoclaw",
+    "harness",
+    "engineering",
+    "tdd",
+    "code-review",
+    "security-audit",
+    "qa",
+    "architecture"
+  ]
+}

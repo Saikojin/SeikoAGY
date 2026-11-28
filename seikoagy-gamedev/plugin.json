@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "seikoagy-gamedev",
+  "displayName": "SeikoAGY GameDev",
+  "version": "1.0.0",
+  "description": "Game Forge autonomous pipelines, Gameplay Atlas mechanics, Three.js 3D/VFX, and Godot, Unity, Unreal, Phaser, and Roblox development skills.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Critique my game loop and cut scope to a playable vertical micro-slice",
+    "Scaffold a Three.js TypeScript browser game with real-GPU QA hooks",
+    "Design a Godot or Unity gameplay subsystem using canonical engine patterns"
+  ],
+  "author": {
+    "name": "Saikojin",
+    "url": "https://github.com/Saikojin"
+  },
+  "homepage": "https://github.com/Saikojin/SeikoAGY",
+  "repository": "https://github.com/Saikojin/SeikoAGY",
+  "license": "MIT",
+  "keywords": [
+    "seikoclaw",
+    "gamedev",
+    "godot",
+    "unity",
+    "unreal",
+    "threejs",
+    "game-design",
+    "vfx"
+  ]
+}
