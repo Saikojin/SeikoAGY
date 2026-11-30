@@ -3,7 +3,7 @@
   "profile": "modular",
   "version": "1.0.0",
   "sourceRepo": "https://github.com/Saikojin/seikoclaw-harness",
-  "sourceCommit": "37e4fd44801e",
+  "sourceCommit": "9b25dd98d339",
   "packs": {
     "seikoagy-core": 79,
     "seikoagy-gamedev": 107,

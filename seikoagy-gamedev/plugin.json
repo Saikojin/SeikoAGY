@@ -3,7 +3,7 @@
   "name": "seikoagy-gamedev",
   "displayName": "SeikoAGY GameDev",
   "version": "1.0.0",
-  "description": "Game Forge autonomous pipelines, Gameplay Atlas mechanics, Three.js 3D/VFX, and Godot, Unity, Unreal, Phaser, and Roblox development skills.",
+  "description": "Game Forge autonomous pipelines, Gameplay Atlas mechanics, Three.js 3D/VFX, deterministic canvas/bot QA scripts, and Godot, Unity, Unreal, Phaser, and Roblox skills.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Critique my game loop and cut scope to a playable vertical micro-slice",

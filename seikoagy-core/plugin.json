@@ -3,7 +3,7 @@
   "name": "seikoagy-core",
   "displayName": "SeikoAGY Core",
   "version": "1.0.0",
-  "description": "24 First-Principle engineering directives, PreToolUse safety guardrails, QA & spec-review gates, security audits, and core developer skills.",
+  "description": "24 First-Principle engineering directives, PreToolUse safety guardrails, contract/spec-coverage/app-probe validators, QA & spec-review gates, and core developer skills.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Run a preflight security and code-quality audit on this repository",

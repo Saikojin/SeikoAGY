@@ -3,7 +3,7 @@
   "name": "seikoagy-blender",
   "displayName": "SeikoAGY Blender",
   "version": "1.0.0",
-  "description": "Blender MCP 3D modeling, art direction, lookdev, rigging, animation, optimization, and game-engine export workflows.",
+  "description": "Blender MCP 3D modeling, art direction, lookdev, rigging, animation, optimization, asset validation, and game-engine export workflows.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Plan a game-ready Blender hard-surface asset pipeline with LODs and UVs",
